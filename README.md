@@ -72,6 +72,9 @@ L0 原点爆发（默认同卡打包 2~3 道正交小题，秒铺开信息面 + 
 ```text
 soup-manifest/
 ├── plugin.json                              # Antigravity 插件清单（1.0.0）
+├── package.json                             # DSH bundle 清单（含 dsh.bundle.patch）
+├── cordis.patch.yml                         # DSH Cordis 组合补丁
+├── index.js                                 # DSH 零构建技能注册入口（复用 skills/）
 ├── LICENSE                                  # MIT 许可证
 ├── assets/logo.svg                          # 素杯卡通咖啡图标
 ├── README.md                                # 本说明
@@ -100,7 +103,11 @@ agy plugin install https://github.com/Fernweh2026/soup-manifest
 
 ### 2. DSH（DeepSeek Harness）
 
-将本仓库 `skills/soup-manifest/` 复制或目录联接（Junction / symlink）到 `~/.dsh/skills/soup-manifest`。
+```bash
+dsh plugin --profile web add github:Fernweh2026/soup-manifest
+```
+
+也可直接将本仓库 `skills/soup-manifest/` 复制或目录联接（Junction / symlink）到 `~/.dsh/skills/soup-manifest`。
 
 ### 3. 其他支持 `SKILL.md` 的 Agent
 

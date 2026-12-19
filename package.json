@@ -1,0 +1,47 @@
+{
+  "name": "dsh-soup-manifest",
+  "version": "1.0.0",
+  "description": "海龟汤显影 (soup-manifest)：通过海龟汤式逆向工程与 DFS 多分支追问，把只言片语显化为完整自洽的情景图谱。",
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": {
+      "default": "./index.js"
+    },
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "skills"
+  ],
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "skill",
+    "turtle-soup",
+    "worldbuilding",
+    "creative-writing"
+  ],
+  "author": "Fernweh2026",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Fernweh2026/soup-manifest.git"
+  },
+  "homepage": "https://github.com/Fernweh2026/soup-manifest#readme",
+  "bugs": {
+    "url": "https://github.com/Fernweh2026/soup-manifest/issues"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "peerDependencies": {
+    "@deepseek-ai/cordis": "^4.0.1",
+    "@deepseek-ai/dsh-skill": ">=0.1.0-rc.1 <0.2.0 || >=0.2.0-rc.1 <0.3.0-0"
+  }
+}
