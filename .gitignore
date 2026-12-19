@@ -1,0 +1,5 @@
+# 本地草稿与临时文件
+*.local.json
+soup-manifest-*.md
+.DS_Store
+Thumbs.db

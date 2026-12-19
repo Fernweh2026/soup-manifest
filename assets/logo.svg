@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="soup-manifest coffee icon">
+  <defs>
+    <linearGradient id="bg" x1="20" y1="16" x2="236" y2="240" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FDE68A"/>
+      <stop offset="55%" stop-color="#FDBA74"/>
+      <stop offset="100%" stop-color="#FB923C"/>
+    </linearGradient>
+    <linearGradient id="cup" x1="62" y1="104" x2="170" y2="192" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#FEF3C7"/>
+    </linearGradient>
+  </defs>
+
+  <!-- 明亮暖色调圆角底徽 -->
+  <rect x="12" y="12" width="232" height="232" rx="58" fill="url(#bg)"/>
+  <rect x="18" y="18" width="220" height="220" rx="52" fill="none" stroke="#FFFFFF" stroke-opacity="0.38" stroke-width="4"/>
+
+  <!-- 三缕粗线条热气 -->
+  <g fill="none" stroke="#FFFFFF" stroke-linecap="round">
+    <path d="M90 80 C80 66, 100 56, 90 42" stroke-width="12"/>
+    <path d="M116 76 C104 58, 128 48, 116 32" stroke-width="13"/>
+    <path d="M142 80 C132 66, 152 56, 142 44" stroke-width="12"/>
+  </g>
+
+  <!-- 杯托 -->
+  <ellipse cx="116" cy="196" rx="72" ry="17" fill="#FFFDF9" stroke="#451A03" stroke-width="10"/>
+
+  <!-- 杯柄（双层描边） -->
+  <path d="M162 122 H176 A20 20 0 0 1 176 162 H160" fill="none" stroke="#451A03" stroke-width="26" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M162 122 H176 A20 20 0 0 1 176 162 H160" fill="none" stroke="#FFFDF9" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- 咖啡杯身 -->
+  <path d="M62 104 L68 156 C70 182, 88 192, 116 192 C144 192, 162 182, 164 156 L170 104 Z"
+        fill="url(#cup)" stroke="#451A03" stroke-width="10" stroke-linejoin="round"/>
+
+  <!-- 咖啡液面与奶泡高光 -->
+  <ellipse cx="116" cy="104" rx="54" ry="15" fill="#78350F" stroke="#451A03" stroke-width="10"/>
+  <path d="M84 103 A34 8 0 0 1 134 98" fill="none" stroke="#D97706" stroke-width="6" stroke-linecap="round"/>
+</svg>
