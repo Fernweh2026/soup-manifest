@@ -1,14 +1,14 @@
 {
   "$schema": "https://antigravity.google/schemas/v1/plugin.json",
   "name": "soup-manifest",
-  "displayName": "海龟汤显影 (soup-manifest)",
-  "version": "1.0.0",
-  "description": "通过海龟汤式逆向工程与深度优先多分支追问，把脑海中的只言片语显化为完整自洽的情景图谱（最适合围绕单个对象铺开，支持基于旧设定二次显影）；内置前期打包快铺开、分阶段接力续挖与「轻模型挖底稿 → 高档模型成文/派生」两步省额度工作流。",
+  "displayName": "海龟汤显影 (manifest)",
+  "version": "1.1.0",
+  "description": "通过海龟汤式逆向工程与深度优先多分支追问，把脑海中的只言片语显化为完整自洽的情景图谱（最适合围绕单个对象铺开，支持基于旧设定二次显影）；默认纯手动触发，内置前期打包快铺开、分阶段接力续挖与「轻模型挖底稿 → 高档模型成文/派生」两步省额度工作流。",
   "logo": "assets/logo.svg",
   "suggestedPrompts": [
-    "/soup-manifest 我有几个碎片，帮我一步步显影成完整情景",
-    "/soup-manifest 继续",
-    "/soup-manifest 成文"
+    "/manifest 我有几个碎片，帮我一步步显影成完整情景",
+    "/manifest 继续",
+    "/manifest 成文"
   ],
   "author": {
     "name": "Fernweh2026",

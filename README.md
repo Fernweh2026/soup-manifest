@@ -1,4 +1,4 @@
-# 海龟汤显影（`soup-manifest`）
+# 海龟汤显影（`manifest` / `soup-manifest`）
 
 > **把脑子里突然蹦出的只言片语，用“海龟汤式逆向工程”一层层显影成完整、自洽的情景图谱。**
 
@@ -8,8 +8,8 @@
 
 - **最适合围绕单个对象 / 单一焦点铺开**（而非同时铺陈多条无关群像线或整本世界百科）。
 - **默认关联 + 明确多词条主动确认拆分**：提问和推演时，默认你提及的各要素彼此存在内在关联；当你明确说明分属两个（或多个）不同单位时才会拆开各自建枝。如果开局丢来的素材明显横跨多个互不相关的对象/词条，AI 会在 `L0` 首轮顺手问 1 小题确认「是绑在同一件事上，还是各自独立拆开显影？」。
-- **支持二次使用（递归显影）**：收口后的档案可直接当作下一轮的背景底座——把旧档案拖入新会话（或贴核心几句），围绕里面的某个新焦点或 `[待定]` 空白（下一幕桥段、子角色、道具、隐藏对手等）再跑一次 `soup-manifest`。新局会自动另存为 `soup-manifest-<新主题>.md`，不会覆盖旧底稿。
-- **听自然语言调遣**：进入技能后无需死背命令，用平时说话的方式表达“接着挖 / 慢点一题一题问 / 我改主意了 / 写出来 / 切出图词”即可自动分流；新开空白会话时，第一句带一下 **`/soup-manifest`**（或「海龟汤显影」）最稳。
+- **支持二次使用（递归显影）**：收口后的档案可直接当作下一轮的背景底座——把旧档案拖入新会话（或贴核心几句），围绕里面的某个新焦点或 `[待定]` 空白（下一幕桥段、子角色、道具、隐藏对手等）再跑一次 `/manifest`。新局会自动另存为 `soup-manifest-<新主题>.md`，不会覆盖旧底稿。
+- **纯手动触发，零误触干扰**：默认设为 `disable-model-invocation: true`（DSH 侧 `modelInvocable: false`），避免平时日常聊天误触发；需要开启时输入 **`/manifest`** 即可。进入技能后用平时说话的方式表达“接着挖 / 慢点一题一题问 / 我改主意了 / 写出来 / 切出图词”即可自动分流。
 
 ---
 
@@ -45,10 +45,10 @@ L0 原点爆发（默认同卡打包 2~3 道正交小题，秒铺开信息面 + 
 在同一条长会话里全程用顶配推理模型跑几十轮单问，会反复重读大量历史上下文并拉长每轮等待。推荐这样拆步用：
 
 1. **第一步 · 挖底稿（开干净新会话 + 轻量/中低档模型）**
-   - 发 `/soup-manifest <你的只言片语>`。
-   - 聊一两层觉得历史变长，说一句「先存档」，再开新会话发 **`/soup-manifest 继续`**，即可自动接上最新账本、甩掉旧过程省缓存。
+   - 发 `/manifest <你的只言片语>`。
+   - 聊一两层觉得历史变长，说一句「先存档」，再开新会话发 **`/manifest 继续`**，即可自动接上最新账本、甩掉旧过程省缓存。
 2. **第二步 · 成文与派生（切高档模型 + 可新开干净会话）**
-   - 发 **`/soup-manifest 成文`** 或 **`/soup-manifest 出图词`**（不用记路径，自动扫描最新底稿；多份时会弹卡片给你点选）。
+   - 发 **`/manifest 成文`** 或 **`/manifest 出图词`**（不用记路径，自动扫描最新底稿；多份时会弹卡片给你点选）。
    - 高档模型只读 1～2KB 纯净底稿，用极低消耗产出高质量定调成文或节点溯源生图提示词。
 
 ---
@@ -57,10 +57,10 @@ L0 原点爆发（默认同卡打包 2~3 道正交小题，秒铺开信息面 + 
 
 | 口令 / 自然表达 | 效果 |
 | :--- | :--- |
-| `/soup-manifest <碎片>` | 开启新显影（默认快铺开） |
-| `/soup-manifest 继续` | 自动找最新账本在新会话接力续挖，甩掉旧历史 |
-| `/soup-manifest 成文` | 自动找最新底稿写定调情景成文 |
-| `/soup-manifest 出图词`（或 `分镜` / `关系卡`） | 自动找最新底稿按需切出对应派生视图 |
+| `/manifest <碎片>` | 开启新显影（默认快铺开） |
+| `/manifest 继续` | 自动找最新账本在新会话接力续挖，甩掉旧历史 |
+| `/manifest 成文` | 自动找最新底稿写定调情景成文 |
+| `/manifest 出图词`（或 `分镜` / `关系卡`） | 自动找最新底稿按需切出对应派生视图 |
 | `慢点` / `单问` | 切回每轮 1 道 `是 / 否` 精细模式 |
 | `回到 <分支>` / `改口：……` | 局部作废受影响推断并回退重挖 |
 | `存档` / `先到这` / `直接帮我补完` | 立即落盘账本 / 导出阶段进度 / 补齐 `[AI补全]` 并收口 |
@@ -71,15 +71,15 @@ L0 原点爆发（默认同卡打包 2~3 道正交小题，秒铺开信息面 + 
 
 ```text
 soup-manifest/
-├── plugin.json                              # Antigravity 插件清单（1.0.0）
+├── plugin.json                              # Antigravity 插件清单（1.1.0）
 ├── package.json                             # DSH bundle 清单（含 dsh.bundle.patch）
 ├── cordis.patch.yml                         # DSH Cordis 组合补丁
-├── index.js                                 # DSH 零构建技能注册入口（复用 skills/）
+├── index.js                                 # DSH 零构建技能注册入口（复用 skills/manifest/）
 ├── LICENSE                                  # MIT 许可证
 ├── assets/logo.svg                          # 素杯卡通咖啡图标
 ├── README.md                                # 本说明
 └── skills/
-    └── soup-manifest/
+    └── manifest/
         ├── SKILL.md                         # 核心状态机与交互契约
         └── references/
             ├── traversal-and-closure.md     # 快慢分层问法、6 项闭合门禁与打包示范
@@ -99,7 +99,7 @@ soup-manifest/
 agy plugin install https://github.com/Fernweh2026/soup-manifest
 ```
 
-或手动克隆到 `~/.gemini/config/plugins/soup-manifest/`，并将 `skills/soup-manifest` 链接（或复制）到 `~/.gemini/config/skills/soup-manifest`。
+或手动克隆到 `~/.gemini/config/plugins/soup-manifest/`，并将 `skills/manifest` 链接（或复制）到 `~/.gemini/config/skills/manifest`。
 
 ### 2. DSH（DeepSeek Harness）
 
@@ -107,8 +107,8 @@ agy plugin install https://github.com/Fernweh2026/soup-manifest
 dsh plugin --profile web add github:Fernweh2026/soup-manifest
 ```
 
-也可直接将本仓库 `skills/soup-manifest/` 复制或目录联接（Junction / symlink）到 `~/.dsh/skills/soup-manifest`。
+也可直接将本仓库 `skills/manifest/` 复制或目录联接（Junction / symlink）到 `~/.dsh/skills/manifest`。
 
 ### 3. 其他支持 `SKILL.md` 的 Agent
 
-直接将 `skills/soup-manifest/` 放入对应 Agent 的技能目录即可。
+直接将 `skills/manifest/` 放入对应 Agent 的技能目录即可。

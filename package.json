@@ -1,7 +1,7 @@
 {
   "name": "dsh-soup-manifest",
-  "version": "1.0.0",
-  "description": "海龟汤显影 (soup-manifest)：通过海龟汤式逆向工程与 DFS 多分支追问，把只言片语显化为完整自洽的情景图谱。",
+  "version": "1.1.0",
+  "description": "海龟汤显影 (manifest)：通过海龟汤式逆向工程与 DFS 多分支追问，把只言片语显化为完整自洽的情景图谱（纯手动触发）。",
   "type": "module",
   "main": "index.js",
   "exports": {

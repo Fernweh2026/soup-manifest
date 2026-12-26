@@ -2,13 +2,13 @@ import { readFile } from 'node:fs/promises'
 import { fileURLToPath } from 'node:url'
 import { BUNDLED_SKILL_RANK } from '@deepseek-ai/dsh-skill'
 
-const PROVIDER_NAME = 'soup-manifest'
-const SKILL_BODY_URL = new URL('./skills/soup-manifest/SKILL.md', import.meta.url)
+const PROVIDER_NAME = 'manifest'
+const SKILL_BODY_URL = new URL('./skills/manifest/SKILL.md', import.meta.url)
 const RESOURCE_BASE = {
   kind: 'directory',
-  path: fileURLToPath(new URL('./skills/soup-manifest/', import.meta.url)),
+  path: fileURLToPath(new URL('./skills/manifest/', import.meta.url)),
 }
-const INVOCATION = { modelInvocable: true, userInvocable: true }
+const INVOCATION = { modelInvocable: false, userInvocable: true }
 const DESCRIPTION =
   '用海龟汤式逆向工程从只言片语和碎片化桥段中，逐层显化并还原出完整、自洽的情景图谱（最适合围绕单个对象铺开，支持二次显影、打包快铺开、分阶段续接与两步省额度成文/派生）。'
 
